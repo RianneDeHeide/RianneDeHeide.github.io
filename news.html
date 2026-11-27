@@ -18,12 +18,28 @@ nav: "news"
 {% for year in news_years %}
 <h2>{{ year }}</h2>
 <ul>
+  {% if year == 2026 %}
+    {% for update in site.data.news_updates %}
+      {% if update.after == 'first-2026' %}
+        {% assign news_html = update.html | replace: '__BASEURL__', site.baseurl %}
+        <li><p>{{ news_html }}</p></li>
+      {% endif %}
+    {% endfor %}
+  {% endif %}
   {% for item in site.data.news %}
     {% if item.year == year %}
       {% assign news_html = item.html | replace: '__BASEURL__', site.baseurl %}
+      {% for update in site.data.news_updates %}
+        {% if update.after == 'replace-16-nov' and item.year == update.year and item.html contains '16 November' and item.html contains 'London School of Economics' %}
+        {% assign news_html = update.html | replace: '__BASEURL__', site.baseurl %}
+      {% endif %}
+      {% if update.after == 'replace-2-dec' and item.year == update.year and item.html contains '2 December' and item.html contains 'Jelle Goeman' %}
+          {% assign news_html = update.html | replace: '__BASEURL__', site.baseurl %}
+        {% endif %}
+      {% endfor %}
       <li><p>{{ news_html }}</p></li>
       {% for update in site.data.news_updates %}
-        {% if update.after != 'before' and update.year == year and item.html contains update.after %}
+        {% if update.after != 'before' and update.after != 'first-2026' and update.after != 'replace-2-dec' and update.after != 'replace-16-nov' and update.year == year and item.html contains update.after %}
           {% assign news_html = update.html | replace: '__BASEURL__', site.baseurl %}
           <li><p>{{ news_html }}</p></li>
         {% endif %}
