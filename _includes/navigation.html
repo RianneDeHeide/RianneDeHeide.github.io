@@ -21,6 +21,7 @@
       <div class="menu-item parent has-submenu"><a {% if current_url == '/research.html' %}class="current" aria-current="page"{% elsif research_section %}class="section-current"{% endif %} href="{{ '/research.html' | relative_url }}">Research</a><button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="submenu-research"><span aria-hidden="true">›</span><span class="visually-hidden">Research submenu</span></button></div>
       <div class="submenu" id="submenu-research" aria-label="Research pages" hidden>
         <a {% if current_url == '/all-publications.html' %}class="current" aria-current="page"{% endif %} href="{{ '/all-publications.html' | relative_url }}">All publications</a>
+        <a {% if current_url == '/research-projects.html' %}class="current" aria-current="page"{% endif %} href="{{ '/research-projects.html' | relative_url }}">Research projects and funding</a>
       </div>
     </div>
     <div class="menu-group{% if notes_section %} open-section{% endif %}">
