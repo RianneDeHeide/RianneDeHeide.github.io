@@ -1,23 +1,11 @@
-WEBSITE-UPDATE 4 DECEMBER 2026 — INCLUSIEF ENGD
+WEBSITE-UPDATE 4 DECEMBER 2026 — INCLUSIEF ENGD OP HOMEPAGE
 
-Dit pakket vervangt de eerdere Working with me / nieuws-update van 4 december.
-Als je die nog niet hebt geüpload, pak deze ZIP uit en vervang de volgende
-bestanden op dezelfde locaties in de GitHub-repository:
+Als je het vorige EngD-pakket al hebt geüpload, vervang alleen index.html.
+Zo niet, vervang alle zeven websitebestanden uit deze ZIP op hun bestaande
+locaties in de repository. Upload dit README-bestand niet.
+Laat _data/news.yml staan. De URL students.html blijft hetzelfde.
 
-contact.html
-students.html
-group.html
-young-academics.html
-_includes/navigation.html
-_data/news_updates.yml
-
-Als je het eerdere pakket van 4 december al hebt geüpload, hoef je alleen
-contact.html, students.html en _data/news_updates.yml te vervangen.
-
-De URL students.html blijft hetzelfde. Index.html en news.html gebruiken de
-nieuwsdata al; deze bestanden hoeven niet opnieuw geüpload te worden.
-Laat _data/news.yml staan. Upload dit README-bestand niet.
-
-De bestanden group.html en young-academics.html zijn ongewijzigd ten opzichte
-van het vorige pakket. Als je intussen zelf wijzigingen hebt aangebracht, pas
-alleen de linktekst Working with me aan in je eigen nieuwste versies.
+De nieuwe EngD-sectie staat na About me en direct boven News.
+Index.html is gebaseerd op de laatste nieuwsupdate van 27 november.
+Als je index.html sinds die update zelf hebt aangepast, neem alleen de
+sectie met id="engd-opportunity" over in je eigen versie.
