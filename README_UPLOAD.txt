@@ -1,15 +1,14 @@
-GitHub update — 27 November 2026
+WEBSITE-UPDATE 4 DECEMBER 2026
 
-Extract the ZIP and upload/replace these three files in the ROOT of your GitHub repository:
+Pak de ZIP uit en vervang de volgende bestanden op dezelfde locaties in de GitHub-repository:
 
-  _data/news_updates.yml
-  index.html
-  news.html
+contact.html
+students.html
+group.html
+young-academics.html
+_includes/navigation.html
+_data/news_updates.yml
 
-Do not replace _data/news.yml. The LSE tense correction is handled by the updated page templates and news_updates.yml.
+De URL students.html blijft hetzelfde. Index.html en news.html gebruiken de nieuwsdata al; deze bestanden hoeven niet opnieuw geüpload te worden. Laat _data/news.yml staan. Upload dit README-bestand niet.
 
-Changes:
-  • 16 November 2026 LSE seminar: “I spoke” (past tense).
-  • 30 November 2026 Nynke Luijten: “whose MSc thesis I supervised”.
-  • The thesis link is explicitly labelled “University of Twente thesis repository”.
-  • All other news, including the symposium, NeurIPS, and maternity leave, is unchanged.
+De bestanden group.html en young-academics.html zijn gebaseerd op de op 4 december opgehaalde openbare bronversies; de inhoudelijke wijziging is beperkt tot de verwijzing Working with me. Als je intussen zelf wijzigingen hebt aangebracht, pas dan alleen die linktekst aan in je eigen nieuwste versies.

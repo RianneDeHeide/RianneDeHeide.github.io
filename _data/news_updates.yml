@@ -10,16 +10,16 @@
   html: '1 April–1 September 2027: I will be on maternity leave.'
 - year: 2026
   after: 2 December
-  html: '30 November: Nynke Luijten, whose MSc thesis I supervised, will defend her thesis, <em>A comparative study of Simon’s two-stage design and e-value-based alternatives in hypothesis testing for Phase II clinical trials</em>, on Monday afternoon. The thesis is available in the <a href="https://purl.utwente.nl/essays/112025" target="_blank" rel="noopener">University of Twente thesis repository</a>.'
+  html: '30 November: Nynke Luijten, whose MSc thesis I supervised, defended her thesis, <em>A comparative study of Simon’s two-stage design and e-value-based alternatives in hypothesis testing for Phase II clinical trials</em>. The thesis is available in the <a href="https://purl.utwente.nl/essays/112025" target="_blank" rel="noopener">University of Twente thesis repository</a>.'
 - year: 2026
   after: 16 November
   html: '20 October: We advertised a full-time, two-year Lecturer in Statistics position in our Statistics group at the University of Twente. Applications closed on 9 November.'
 - year: 2026
   after: first-2026
-  html: '13 December: I will give an invited talk at the <a href="https://e-values-workshop.github.io/" target="_blank" rel="noopener">E-Values: From Statistics to ML</a> workshop at NeurIPS 2026 in Paris.'
+  html: '13 December: I will give an invited talk at the <a href="https://e-values-workshop.github.io/" target="_blank" rel="noopener">E-Values: From Statistics to ML</a> workshop at NeurIPS 2026 in Paris, where I will also present a poster on my paper <a href="https://arxiv.org/abs/2608.19903" target="_blank" rel="noopener"><em>Where Does the Union Bound Go? Best-Arm Identification and Strong FWER Control</em></a>.'
 - year: 2026
   after: replace-16-nov
   html: '16 November: I spoke at the <a href="https://www.lse.ac.uk/statistics/events/research-seminars-2026-2027" target="_blank" rel="noopener">Statistics and Data Science Seminar</a> at the London School of Economics.'
 - year: 2026
   after: replace-2-dec
-  html: '2 December: I will speak at the <a href="https://www.vvsor.nl/biometrics/events/symposium-on-flexible-user-adaptive-multiple-testing-methods/" target="_blank" rel="noopener">Symposium on Flexible User-Adaptive Multiple Testing Methods</a> at LUMC in Leiden, organised in honour of Jelle Goeman receiving the 2025 Hans van Houwelingen Biometry Award.'
+  html: '2 December: I spoke at the <a href="https://www.vvsor.nl/biometrics/events/symposium-on-flexible-user-adaptive-multiple-testing-methods/" target="_blank" rel="noopener">Symposium on Flexible User-Adaptive Multiple Testing Methods</a> at LUMC in Leiden, organised in honour of Jelle Goeman receiving the 2025 Hans van Houwelingen Biometry Award.'
