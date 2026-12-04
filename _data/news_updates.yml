@@ -18,6 +18,9 @@
   after: first-2026
   html: '13 December: I will give an invited talk at the <a href="https://e-values-workshop.github.io/" target="_blank" rel="noopener">E-Values: From Statistics to ML</a> workshop at NeurIPS 2026 in Paris, where I will also present a poster on my paper <a href="https://arxiv.org/abs/2608.19903" target="_blank" rel="noopener"><em>Where Does the Union Bound Go? Best-Arm Identification and Strong FWER Control</em></a>.'
 - year: 2026
+  after: first-2026
+  html: '4 December: I will soon advertise a two-year <a href="https://www.utwente.nl/en/education/tgs/engd/" target="_blank" rel="noopener">Engineering Doctorate (EngD)</a> position in collaboration with <a href="https://www.nki.nl/research/find-a-researcher/researchers/renaud-tissier" target="_blank" rel="noopener">Renaud Tissier</a> at the Netherlands Cancer Institute (NKI). The project will focus on sequential validation of surrogate endpoints in oncology trials, using e-values and developing statistical software in R. See <a href="__BASEURL__/students.html#engd">Working with me</a> for details. Please wait until the vacancy appears on <a href="https://utwentecareers.nl/en/" target="_blank" rel="noopener">UTwente Careers</a> and apply there. Please do not email me about this position.'
+- year: 2026
   after: replace-16-nov
   html: '16 November: I spoke at the <a href="https://www.lse.ac.uk/statistics/events/research-seminars-2026-2027" target="_blank" rel="noopener">Statistics and Data Science Seminar</a> at the London School of Economics.'
 - year: 2026
