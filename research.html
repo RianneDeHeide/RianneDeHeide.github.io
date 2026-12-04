@@ -12,6 +12,9 @@ nav: "research"
 {% assign sorted_items = site.data.research_items | sort: 'sort_date' | reverse %}
 {% for topic in site.data.research_topics %}
 <h2 id="{{ topic.id }}">{{ topic.title }}</h2>
+{% if topic.id == 'e-values-anytime' %}
+<p><a href="https://e-value-community.github.io/" target="_blank" rel="noopener">E-value community</a> &nbsp;·&nbsp; <a href="https://e-value-community.github.io/e-value-bibliography/" target="_blank" rel="noopener">E-value bibliography</a>.</p>
+{% endif %}
 <ul class="publication-list">
   {% for item in sorted_items %}
     {% if item.topics contains topic.id %}
@@ -20,7 +23,6 @@ nav: "research"
   {% endfor %}
 </ul>
 {% endfor %}
-
 <h2 id="software">Software</h2>
 <ul class="publication-list">
 <li><p><a href="https://CRAN.R-project.org/package=SafeBayes" target="_blank" rel="noopener"><b>R package SafeBayes</b></a><br/>

@@ -1,0 +1,36 @@
+<script>
+(function () {
+  var main = document.getElementById('layout-content');
+  if (!main || main.querySelector('.page-toc')) return;
+  var headings = Array.from(main.querySelectorAll('h2'));
+  if (headings.length < 5 || main.textContent.trim().split(/\s+/).length < 1500) return;
+  var nav = document.createElement('nav');
+  nav.className = 'page-toc';
+  nav.setAttribute('aria-label', 'Contents');
+  var title = document.createElement('p');
+  var strong = document.createElement('strong');
+  strong.textContent = 'Contents';
+  title.appendChild(strong);
+  nav.appendChild(title);
+  var ul = document.createElement('ul');
+  headings.forEach(function (heading, i) {
+    if (!heading.id) {
+      var base = heading.textContent.trim().toLowerCase().replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section-' + (i + 1);
+      var id = base, n = 2;
+      while (document.getElementById(id)) id = base + '-' + n++;
+      heading.id = id;
+    }
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = '#' + heading.id;
+    a.textContent = heading.textContent.trim();
+    li.appendChild(a); ul.appendChild(li);
+  });
+  nav.appendChild(ul);
+  headings[0].before(nav);
+  // Allow direct links to generated heading anchors on initial page load.
+  if (location.hash) {
+    try { var target = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (target) target.scrollIntoView(); } catch (_) {}
+  }
+}());
+</script>

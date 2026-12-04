@@ -18,6 +18,7 @@ E-mail: <a href="{{ '/contact.html' | relative_url }}">Email me</a> <br/> <br/><
 <p>CWI: office L136 <br/>
 Science Park 123 <br/>
 1098 XG Amsterdam</p>
+<p><a href="https://scholar.google.nl/citations?user=_Yo_lHcAAAAJ&amp;hl=nl&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a> &nbsp;·&nbsp; <a href="https://arxiv.org/search/?query=de+Heide%2C+Rianne&amp;searchtype=author" target="_blank" rel="noopener">arXiv</a></p>
 </div></div>
 <h2>About me</h2>
 <p>I am an Associate Professor of Mathematical Statistics and Chair of the <a href="https://www.utwente.nl/en/eemcs/stat/" target="_blank" rel="noopener">Statistics group (STAT)</a> at the <a href="https://www.utwente.nl" target="_blank" rel="noopener">University of Twente</a>, and a Researcher in the <a href="https://www.cwi.nl/en/research/machine-learning/" target="_blank" rel="noopener">Machine Learning group</a> at the <a href="https://www.cwi.nl/en/" target="_blank" rel="noopener">Centrum Wiskunde &amp; Informatica</a>.</p>
@@ -84,9 +85,22 @@ Science Park 123 <br/>
 </ul>
 <p><a href="{{ '/research.html' | relative_url }}">More about my research</a>.</p>
 <h2>Recent papers</h2>
-{% assign dynamic_eclosure = site.data.research_items | where: "id", "item-25" | first %}
-{% assign carefree = site.data.research_items | where: "id", "item-14" | first %}
+{% assign recent_items = site.data.research_items | sort: 'sort_date' | reverse %}
+{% assign papers_shown = 0 %}
 <ul class="publication-list">
-<li>{% include research_item.html item=dynamic_eclosure %}</li>
-<li>{% include research_item.html item=carefree %}</li>
+{% for item in recent_items %}
+  {% assign item_html_lower = item.html | downcase %}
+  {% assign show_paper = false %}
+  {% if item.group == 'Publications' or item.group == 'Preprints' %}
+    {% assign show_paper = true %}
+  {% elsif item.group == 'Work in process' and item_html_lower contains 'arxiv.org' %}
+    {% assign show_paper = true %}
+  {% endif %}
+  {% if show_paper %}
+    <li>{% include research_item.html item=item %}</li>
+    {% assign papers_shown = papers_shown | plus: 1 %}
+    {% if papers_shown >= 3 %}{% break %}{% endif %}
+  {% endif %}
+{% endfor %}
 </ul>
+<p><a href="{{ '/all-publications.html' | relative_url }}">All publications and research outputs</a></p>

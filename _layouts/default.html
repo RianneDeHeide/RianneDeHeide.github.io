@@ -18,6 +18,7 @@
     {% include navigation.html %}
     <main id="layout-content" tabindex="-1">
       {{ content }}
+      {% if page.last_updated %}<p class="meta">Last updated: <time datetime="{{ page.last_updated | date: '%Y-%m-%d' }}">{{ page.last_updated | date: '%-d %B %Y' }}</time></p>{% endif %}
     </main>
   </div>
 <script>
@@ -28,7 +29,6 @@
     var submenu = group.querySelector('.submenu');
     if (!button || !submenu) return;
     var dismissLock = false;
-
     function setOpen(open) {
       submenu.hidden = !open;
       button.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -47,7 +47,6 @@
       dismissLock = false;
       setOpen(submenu.hidden);
     });
-
     group.addEventListener('mouseenter', function () {
       if (hoverQuery.matches) {
         dismissLock = false;
@@ -78,5 +77,8 @@
   });
 }());
 </script>
+{% if page.url == '/phd-netherlands.html' or page.url == '/during-phd.html' or page.url == '/postdocs.html' %}
+{% include long-page-toc.html %}
+{% endif %}
 </body>
 </html>
