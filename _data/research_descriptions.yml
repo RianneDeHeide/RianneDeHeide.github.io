@@ -1,0 +1,54 @@
+# Descriptions for the individual research pages, indexed by research_id.
+# Abstracts and summaries remain in the original _papers files.
+item-01: We use bidirectional LSTM models trained on Greek text to investigate the authorship of the disputed Pauline letters.
+  We compare the classifications of the disputed letters under two versions of the model.
+item-02: We develop the theory of e-values for hypothesis testing under optional continuation. We introduce growth-rate optimality
+  as an analogue of power and derive growth-rate-optimal e-values for composite hypotheses, including models with nuisance
+  parameters.
+item-03: We study growth-rate-optimal e-statistics for testing between group-invariant models. Under suitable conditions,
+  we show that the likelihood ratio of a maximally invariant statistic is optimal and coincides with a Bayes factor based
+  on a right Haar prior.
+item-04: We study local feature-attribution explanations for machine-learning decisions and prove that, in general, robustness
+  to small changes in the input and sensitivity to actionable recourse cannot be achieved simultaneously by a single attribution
+  method.
+item-05: We analyse Top Two algorithms for fixed-confidence best-arm identification, identifying conditions on the leader,
+  challenger and arm distributions under which theoretical guarantees can be obtained beyond the Gaussian setting.
+item-06: We study Bayesian learning when new hypotheses can be introduced over time. We show that an existing open-minded
+  Bayesian approach does not preserve the classical merger guarantee, and propose a modification that preserves a version
+  of that guarantee.
+item-07: We study stochastic bandits with a possibly infinite number of arms, a positive proportion of which are optimal.
+  We derive lower and upper bounds for cumulative regret and best-arm identification.
+item-08: We respond to Volker Kessler’s proposal to add mathematics to Rudolf Bohren’s list of areas in which God becomes
+  beautiful. We argue that this addition is unnecessary and discuss several assumptions about the philosophy of mathematics.
+item-09: We distinguish three mathematical interpretations of the claim that Bayesian hypothesis testing allows optional stopping
+  and prove results for each. We also study the role of group invariance and improper priors.
+item-10: We investigate the effect of optional stopping on Bayesian hypothesis testing. We show that guarantees can fail for
+  default or pragmatic priors and distinguish three types of default priors with different behaviour under optional stopping.
+item-11: We analyse Top-Two Thompson Sampling for fixed-confidence best-arm identification and introduce Top-Two Transportation
+  Cost, a computationally less expensive sampling rule. We derive sample-complexity and posterior-convergence results.
+item-12: We study generalised Bayesian inference under model misspecification. We prove posterior concentration results for
+  generalised linear models with suitable learning rates and derive MCMC methods for Bayesian lasso and logistic regression.
+item-13: In our discussion of Yao and coauthors’ paper on stacking Bayesian predictive distributions, we consider Bayesian
+  model averaging under misspecification and explain why log-score stacking does not resolve hypercompression.
+item-14: We study multiple testing with e-processes when data collection for individual hypotheses is adaptive. We argue for
+  using the running suprema of the e-processes and show that applying e-BH to suitably adjusted suprema gives FDR-sup control
+  under arbitrary dependence.
+item-15: We develop a closure principle for multiple testing with expected-loss control, including false discovery rate control.
+  We characterise procedures with these guarantees in terms of general closed testing with e-values and derive results on
+  simultaneous validity and post-hoc flexibility.
+item-16: We study how to extend the Benjamini–Hochberg procedure to allow more flexibility while retaining false discovery
+  rate control.
+item-17: We study the interactive identification of edge orientations using methods from optimisation.
+item-18: We study permutation-based false discovery rate control using the e-closure principle.
+item-19: I study the use of e-values for early efficacy and futility decisions in clinical trials, partly in collaboration
+  with Nynke Luijten and Vincent van der Noort.
+item-20: We develop anytime-valid log-rank tests for randomised clinical trials.
+item-21: We study multiple testing with evidence that is updated over time and may be inspected at arbitrary stopping times.
+item-22: In my PhD thesis, I study generalised Bayesian inference under misspecification, the philosophical foundations of
+  Bayesian learning, optional stopping and Bayesian methods for sequential decision problems.
+item-23: In my MSc thesis, I study the Safe-Bayesian approach to the Bayesian lasso under model misspecification.
+item-24: We study the connection between generalised Bayesian inference with learning rates and Bayesian updating of credal
+  sets in imprecise probability.
+item-25: I develop a closure principle for multiple testing when new hypotheses arrive over time and evidence for existing
+  hypotheses continues to evolve. I study coherence across time and hypothesis families of different sizes, derive simultaneous
+  stopped-FDR and SupFDR guarantees, and characterise horizon-coherent e-mergers.
