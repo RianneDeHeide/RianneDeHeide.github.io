@@ -16,6 +16,9 @@
   html: '20 October: We advertised a full-time, two-year Lecturer in Statistics position in our Statistics group at the University of Twente. Applications closed on 9 November.'
 - year: 2026
   after: first-2026
+  html: '17 December: A new preprint with Yury Tavyrikov and Jelle Goeman, <a href="__BASEURL__/research/e-processes-common-filtration/"><em>E-processes in a common filtration: a dependence structure for merging p-values</em></a>, is now available on <a href="https://arxiv.org/abs/2612.26661" target="_blank" rel="noopener">arXiv</a>. We prove that, for anytime-valid p-values obtained from e-processes valid in a common filtration, the sharp correction factor for Simes’ test is asymptotic to log log <i>K</i>, compared with log <i>K</i> under arbitrary dependence.'
+- year: 2026
+  after: first-2026
   html: '13 December: I gave an invited talk and presented a <a href="__BASEURL__/BAI_unionbound_NeurIPS2026_poster.pdf">poster</a> at the <a href="https://e-values-workshop.github.io/" target="_blank" rel="noopener">E-Values: From Statistics to ML</a> workshop at NeurIPS 2026 in Paris. The poster was on my note <a href="__BASEURL__/notes/bai-union-bound-fwer/"><em>Where Does the Union Bound Go? Best-Arm Identification and Strong FWER Control</em></a> (<a href="https://arxiv.org/abs/2608.19903" target="_blank" rel="noopener">arXiv</a>).'
 - year: 2026
   after: first-2026

@@ -1,3 +1,17 @@
+- title: 'E-processes in a common filtration: a dependence structure for merging p-values'
+  group: Preprints
+  html: '<p><b>E-processes in a common filtration: a dependence structure for merging p-values</b><br/>
+
+    Yury Tavyrikov, Jelle J. Goeman and Rianne de Heide<br/>
+
+    <a href="https://arxiv.org/abs/2612.26661" target="_blank" rel="noopener">arXiv</a>, 2026 &nbsp;&nbsp; <a href="https://arxiv.org/pdf/2612.26661" target="_blank" rel="noopener">PDF</a></p>'
+  id: item-26
+  paper_path: '/research/e-processes-common-filtration/'
+  year: 2026
+  topics:
+  - e-values-anytime
+  - multiple-testing
+  sort_date: '2026-12-16'
 - title: 'Dynamic e-closure for online hypotheses with any-time-valid evidence: closure principles and projective mergers'
   group: Work in process
   html: '<p><b>Dynamic e-closure for online hypotheses with any-time-valid evidence: closure principles and projective mergers</b><br/>
@@ -313,7 +327,7 @@
 
     Yury Tavyrikov, Jelle Goeman and Rianne de Heide <br/>
 
-    Poster presented at SAVI, June 30 2026, paper in preparation.    <a href="https://riannedeheide.github.io/PosterSAVI2026Yury.pdf" target="_blank" rel="noopener">poster</a></p>'
+    Poster presented at SAVI, June 30 2026.    <a href="https://riannedeheide.github.io/PosterSAVI2026Yury.pdf" target="_blank" rel="noopener">poster</a> &nbsp; <a href="https://riannedeheide.github.io/research/e-processes-common-filtration/">related preprint</a></p>'
   id: item-21
   paper_path: '/research/multiple-testing-anytime-valid-evidence/'
   year: 2026
